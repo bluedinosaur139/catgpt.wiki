@@ -110,3 +110,5 @@ Just a teaser of CatGpt OS:
 ![Screenshot_20240926_062636](https://github.com/user-attachments/assets/cad0ad60-dd18-4a9a-80c7-54976a9a3757)
 
 ![Screenshot_20240927_174720](https://github.com/user-attachments/assets/35144fa7-e281-4665-9d0b-219c71abb7d8)
+
+![Screenshot_20240927_151837](https://github.com/user-attachments/assets/e745d2f6-f223-48e0-b21e-2c057a9271d4)
