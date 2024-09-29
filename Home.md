@@ -1,4 +1,8 @@
+![CatGPTMascots](https://github.com/user-attachments/assets/da1f2d1d-51b7-4745-92ab-eed881e140bd)
+
+
 CatGPT: The Ultimate Feline Chat Assistant
+
 
 
 Welcome to CatGPT!
@@ -66,19 +70,15 @@ How to Use (Installation)
 
 Step 1: Clone the Repo
 
-git clone https://github.com/YourRepo/CatGPT.git
-cd CatGPT
+git clone https://github.com/YourRepo/CatGPT.git; cd CatGPT
 
 Step 2: Set Up the Virtual Environment (For Vosk)
 
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
+python3 -m venv venv; source venv/bin/activate; pip install -r requirements.txt
 
 Step 3: Run the Application
 
-npm install
-npm start
+npm install; npm start
 
 Step 4: Optional - Install Desktop Entry (Linux)
 
@@ -98,3 +98,15 @@ Stay tuned for more updates as we finish integrating speech recognition and poli
 Contributions: PRs, issues, and discussions are always welcome. If you're a cat lover with a knack for code, feel free to join the team!
 
 😸 Meow! - From your favorite digital cat-girl, bringing you the best AI experience!
+
+Just a teaser of CatGpt OS:
+
+![Screenshot_20240926_055543](https://github.com/user-attachments/assets/26b45c26-e481-4671-8a7f-4497f782ca45)
+
+![Screenshot_20240926_041249](https://github.com/user-attachments/assets/6cad75a8-fb29-4450-b08c-d7c317c50e51)
+
+![Screenshot_20240923_192415](https://github.com/user-attachments/assets/d1605ebe-3f8f-41d8-8bc2-4d7022f25cac)
+
+![Screenshot_20240926_062636](https://github.com/user-attachments/assets/cad0ad60-dd18-4a9a-80c7-54976a9a3757)
+
+![Screenshot_20240927_174720](https://github.com/user-attachments/assets/35144fa7-e281-4665-9d0b-219c71abb7d8)
